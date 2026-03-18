@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<html>
+
+<head>
+  <title>Pro Snake</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <h2>Score: <span id="score">0</span></h2>
+  <h3>High Score: <span id="highScore">0</span></h3>
+
+  <canvas id="gameCanvas"></canvas>
+
+  <button id="startBtn">Start</button>
+  <button id="restartBtn" style="display:none;">Restart</button>
+
+  <div class="mobile-controls">
+    <button class="control-btn" data-dir="UP">▲</button><br>
+    <button class="control-btn" data-dir="LEFT">◀</button>
+    <button class="control-btn" data-dir="RIGHT">▶</button><br>
+    <button class="control-btn" data-dir="DOWN">▼</button>
+  </div>
+  <script src="script.js"></script>
+
+
+</body>
+
+</html>
